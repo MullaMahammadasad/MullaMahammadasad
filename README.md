@@ -1,27 +1,18 @@
-# Mulla Mahammadasad
+# Projects
 
-Python developer working across operating systems, artificial intelligence, automation, and low-level software.
+## Active
 
-## Projects
+- [ProjectAlpha](https://github.com/MullaMahammadasad/ProjectAlpha) - Experimental evolutionary code optimization framework using LLM-guided search, Docker isolation, and SQLite archives.
+- [AgentBridge](https://github.com/MullaMahammadasad/AgentBridge) - AI-native task execution and commerce platform using structured browser data and human-approved transactions.
+- [Wave](https://github.com/MullaMahammadasad/Wave) - Python experiment for encoding and decoding text through binary FSK audio.
+- [BrowAI](https://github.com/MullaMahammadasad/Browai) - Headless JSON-native browser engine.
 
-- [AgentBridge](https://github.com/MullaMahammadasad/AgentBridge) - Python agents and component integration.
-- [SAGE-OS](https://github.com/MullaMahammadasad/SAGE-OS) - Operating system and systems programming experiments.
-- [browai](https://github.com/MullaMahammadasad/browai-) - Python project for AI-oriented browser workflows.
-- [wave](https://github.com/MullaMahammadasad/wave) - Python application experiments.
-- [E-Library](https://github.com/MullaMahammadasad/e-library) - HTML and CSS library interface.
-- [ZAAB](https://github.com/MullaMahammadasad/ZAAB) - Software project repository.
+## Other
 
-## Technologies
+- [SAGE-OS](https://github.com/MullaMahammadasad/SAGE-OS) - Operating system experiments.
+- [E-Library](https://github.com/MullaMahammadasad/E-library) - Static HTML and CSS e-library storefront.
+- [Book Store](https://github.com/MullaMahammadasad/Book-Store) - Book store project.
 
-Python, C, Rust, Shell, HTML, CSS, Git, GitHub.
+## Stack
 
-## GitHub Statistics
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=MullaMahammadasad&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MullaMahammadasad&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
-## Contact
-
-- Email: [Asadmulla31@gmail.com](mailto:Asadmulla31@gmail.com)
+Python, C, Rust, Shell, HTML, CSS, Git, Docker, SQLite.
